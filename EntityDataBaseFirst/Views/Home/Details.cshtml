@@ -1,0 +1,36 @@
+﻿@model EntityDataBaseFirst.Models.Employee
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Employee</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.EmployeeName)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.EmployeeName)
+        </dd>
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.EmployeeAge)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.EmployeeAge)
+        </dd>
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.Employeesalary)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.Employeesalary)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a class="btn btn-warning" asp-action="Edit" asp-route-id="@Model?.EmployeeId">Edit</a> |
+    <a class="btn btn-success" asp-action="GetAllEmployee">Back to List</a>
+</div>
